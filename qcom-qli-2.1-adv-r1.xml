@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+	<remote name="qualcomm-linux" fetch="https://github.com/qualcomm-linux" />
+	<project name="meta-qcom-releases" remote="qualcomm-linux" path="meta-qcom-releases" revision="refs/tags/qli-2.1" />
+
+	<remote name="advantech-eecc" fetch="https://github.com/Advantech-EECC"/>
+	<project name="meta-modular-bsp-qcom" remote="advantech-eecc" path="meta-modular-bsp-qcom" revision="de90a63c34c46a6af74f4bff71be713d39c2f4de" />
+</manifest>
